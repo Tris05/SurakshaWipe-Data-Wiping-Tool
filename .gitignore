@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Build files
+build/
+dist/
+*.so
+*.o
+*.a
+*.dll
+*.dylib
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Private cryptographic keys (NEVER COMMIT)
+private.pem
+*.key
+*.pem
+
+# Environment/config secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
